@@ -1,0 +1,13 @@
+234m456p66s78s9s,pon:555z
+
+
+west
+east
+tsumo
+
+1
+0
+
+
+no
+quit
